@@ -11,7 +11,7 @@ The goal is the development of a very simple blog APIs.
 
 The blog can be consulted both by registered users and in anonymous mode, therefore without access. The registered user can be a Premium subscriber and in this case will have exclusive functions available.    
 The anonymous user can only view the list of articles or the details of a single article, with its comments.    
-The registered user can, in addition to what the anonymous user can do, create articles, edit their articles and delete their articles. In addition to this he can comment on articles.    
+The registered user can, in addition to what the anonymous user can do, create articles, edit their articles, delete their articles and comment on existing articles.    
 
 ***
 
