@@ -87,3 +87,7 @@ Use the Exception Handler for handling errors of any kind with these error codes
 
 ## Authentication
 Use API Request Headers to pass the access token (`api_token`) as the value of the `Authorization` header.
+
+**Well done!**   
+If you've made it this far then you'll have a basic API service ready to handle the backend of a blog.   
+Take your time to review any unclear points and refactor the code you've written so far and buckle up, because in the [bonus section](Bonus-steps) you'll find new technologies and new ideas that will make your project ready for production!
