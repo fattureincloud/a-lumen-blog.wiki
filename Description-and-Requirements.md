@@ -71,6 +71,10 @@ To store data we will use a MySQL database: each entity will have a dedicated ta
 | /auth/register             | POST   | Allows you to register to the blog as a user.                                                                                           | no                      |
 | /auth/login                | POST   | Allows you to retrieve your access_token using email and password.                                                                      | no                      |
 
+**N.B.:** use all the features of the Lumen templates you have available to achieve the required result for the various endpoints. Among these certainly play an important role Middlewares and Relationships and, in some cases, Mutators and Accessors.
+> What would you use Middleware for? What about Relationships? While Mutators when we could use them?
+
+
 ***
 
 ## Error handling
