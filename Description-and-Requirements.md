@@ -74,6 +74,8 @@ To store data we will use a MySQL database: each entity will have a dedicated ta
 **N.B.:** use all the features of the Lumen templates you have available to achieve the required result for the various endpoints. Among these certainly play an important role Middlewares and Relationships and, in some cases, Mutators and Accessors.
 > What would you use Middleware for? What about Relationships? While Mutators when we could use them?
 
+**Additional hint:** Eloquent, the ORM used in Lumen, is stupid: don't expect it to perform joins between entities. Instead, it will make separate queries for each entity, filtering for the keys in the relationship.
+You might want to have middleware that logs queries, so that you can monitor how the extractions occur, especially in lists, and optimize them using [eager loading](https://laravel.com/docs/8.x/eloquent-relationships#eager-loading).
 
 ***
 
