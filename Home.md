@@ -3,7 +3,7 @@ Before starting I recommend that you take a look at the [Lumen documentation](ht
 
 A Lumen Blog is an exercise that will allow you to **better understand how PHP and Lumen work**.    
 
-You will learn to follow the MVC pattern provided by the framework, define the endpoints accessible from the outside and use the main data structures and features provided by the library, including Traits, Middleware, relationships between Models and migrations.
+You will learn to follow the [MVC pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) provided by the framework, define the endpoints accessible from the outside and use the main data structures and features provided by the library, including Traits, Middleware, relationships between Models and migrations.
 
 ***
 
@@ -16,9 +16,9 @@ The registered user can, in addition to what the anonymous user can do, create a
 ***
 
 ## Table of contents
-[Environment setup](Setup.md)   
-[Description and Requirements](Description-and-Requirements.md)   
-[Bonus steps](Bonus-steps.md)   
+[Environment setup](Setup)   
+[Description and Requirements](Description-and-Requirements)   
+[Bonus steps](Bonus-steps)   
 
 ***
 
