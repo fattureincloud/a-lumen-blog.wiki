@@ -13,15 +13,12 @@ The blog can be consulted both by registered users and in anonymous mode, theref
 The anonymous user can only view the list of articles or the details of a single article, with its comments.    
 The registered user can, in addition to what the anonymous user can do, create articles, edit their articles and delete their articles. In addition to this he can comment on articles.    
 
-**Bonus:**
-The registered user who is a Premium subscriber can, in addition to what the registered user can do, edit and delete their own comments.
-
 ***
 
 ## Table of contents
-[Environment setup](#Setup)   
-[Description and Requirements](#Description-and-Requirements)   
-[Bonus steps](#Bonus)   
+[Environment setup](Setup.md)   
+[Description and Requirements](Description-and-Requirements.md)   
+[Bonus steps](Bonus-steps.md)   
 
 ***
 
