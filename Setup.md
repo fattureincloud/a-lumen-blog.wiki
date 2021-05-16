@@ -12,5 +12,7 @@ docker exec -it a-lumen-blog-backend bash -c "rm -rf tmp"
 
 > What did we just do?
 
+***
+
 **Now you are ready to go!**   
 Head to [Description and Requirements](https://github.com/fattureincloud/a-lumen-blog/wiki/Description-and-Requirements) page to start working on the project.
