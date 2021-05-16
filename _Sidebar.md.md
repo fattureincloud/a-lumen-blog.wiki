@@ -1,0 +1,10 @@
+- [[Home]]
+- [[Setup]]
+- [[Description and Requirements]]
+  - [Data structure](Description-and-Requirements#data-structure)
+  - [Required endpoints](Description-and-Requirements#required-endpoints)
+  - [Error handling](Description-and-Requirements#error-handling)
+  - [Authentication](Description-and-Requirements#authentication)
+- [[Bonus steps]]
+  - [Authorization and Authentication](Bonus-steps#authorization-and-authentication)
+  - [Subscription](Bonus-steps#subscription)
