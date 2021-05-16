@@ -1,6 +1,6 @@
 To speed up the initial setup we created a dedicated repository containing only the files needed to launch a Docker container equipped with Composer for project initialization and Apache 2 to serve the API externally, providing a **zero-time configuration environment**.
 
-You can start creating a new repository from this template and setup the environment:
+You can start [creating a new repository from this template](https://github.com/fattureincloud/a-lumen-blog/generate) and setup the environment:
 
 ```bash
 cp .env.example .env
