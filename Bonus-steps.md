@@ -1,5 +1,5 @@
 > Q: What could be better than reinventing the wheel?   
-> A: Simple, reinvent it, figure out how to make it work and then discover other systems that already exist that allow you to solve a problem faster, more completely and more safely.
+> A: Simple, reinvent it, figure out how to make it work and then discover other systems that already exist that allow you to solve the problem faster, more completely and more safely.
 
 Below are some bonus steps you can follow and implement to improve the code you've written so far using classes and methods offered by the framework or other libraries
 
