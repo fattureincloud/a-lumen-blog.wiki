@@ -3,7 +3,7 @@
 
 Below are some bonus steps you can follow and implement to improve the code you've written so far using classes and methods offered by the framework or other libraries
 
-## Authorization
+## Authorization and Authentication
 Uses Traits to set the `user_id` in creation of posts and comments automatically, without having to manage it in every Controller function.
 
 Use the Gates and Policies to authorize the modification and deletion of posts and comments so that they can be modified and deleted only by their creator.
