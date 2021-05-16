@@ -15,3 +15,14 @@ The registered user can, in addition to what the anonymous user can do, create a
 
 **Bonus:**
 The registered user who is a Premium subscriber can, in addition to what the registered user can do, edit and delete their own comments.
+
+***
+
+## Table of contents
+[Environment setup](#setup)   
+[Description and Requirements](#requirements)   
+[Bonus steps](bonus)   
+
+***
+
+Live example: [https://github.com/aronnebrivio/a-lumen-blog](https://github.com/aronnebrivio/a-lumen-blog)
