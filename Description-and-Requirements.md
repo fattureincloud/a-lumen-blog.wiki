@@ -1,12 +1,10 @@
-# Description and Requirements
-- [Description and Requirements](#description-and-requirements)
-  - [Data structure](#data-structure)
-    - [User](#user)
-    - [Post](#post)
-    - [Comment](#comment)
-  - [Required endpoints](#required-endpoints)
-  - [Error handling](#error-handling)
-  - [Authentication](#authentication)
+- [Data structure](#data-structure)
+  - [User](#user)
+  - [Post](#post)
+  - [Comment](#comment)
+- [Required endpoints](#required-endpoints)
+- [Error handling](#error-handling)
+- [Authentication](#authentication)
 
 
 ## Data structure

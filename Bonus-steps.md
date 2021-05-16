@@ -1,5 +1,3 @@
-# Bonus steps
-
 > Q: What could be better than reinventing the wheel?   
 > A: Simple, reinvent it, figure out how to make it work and then discover other systems that already exist that allow you to solve a problem faster, more completely and more safely.
 

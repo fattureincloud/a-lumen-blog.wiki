@@ -19,9 +19,9 @@ The registered user who is a Premium subscriber can, in addition to what the reg
 ***
 
 ## Table of contents
-[Environment setup](#setup)   
-[Description and Requirements](#requirements)   
-[Bonus steps](bonus)   
+[Environment setup](#Setup)   
+[Description and Requirements](#Description-and-Requirements)   
+[Bonus steps](#Bonus)   
 
 ***
 
